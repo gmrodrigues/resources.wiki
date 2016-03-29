@@ -1,1 +1,1 @@
-[Publishing to Maven Central](Publishing to Maven Central)
+* [Publishing to Maven Central](Publishing to Maven Central)
